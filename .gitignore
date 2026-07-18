@@ -1,0 +1,20 @@
+# Зависимости
+node_modules/
+
+# Секреты и ключи — НИКОГДА не коммитить
+.env
+service-account.json
+*.secret.json
+.secrets/
+
+# Персональные данные абитуриентов — НИКОГДА не коммитить
+incoming/
+archive/
+*.xlsx
+*.xls
+*.csv
+
+# Служебное
+*.log
+.DS_Store
+Thumbs.db

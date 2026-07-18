@@ -1,0 +1,20 @@
+{
+  "name": "priemka-rating",
+  "version": "1.0.0",
+  "description": "Автоматизация ежедневного пересбора рейтинг-листов приёмной кампании СПО: xlsx → Google Sheets, разнос по специальностям, приватность by design",
+  "type": "commonjs",
+  "scripts": {
+    "import": "node src/import-xlsx.js",
+    "import:write": "node src/import-xlsx.js --write",
+    "process": "node src/process.js",
+    "process:write": "node src/process.js --write",
+    "process:create": "node src/process.js --write --create-missing",
+    "migrate-att": "node src/migrate-att-to-sheet.js"
+  },
+  "keywords": ["google-sheets", "automation", "xlsx", "nodejs", "admissions"],
+  "license": "MIT",
+  "dependencies": {
+    "googleapis": "^144.0.0",
+    "xlsx": "^0.18.5"
+  }
+}
